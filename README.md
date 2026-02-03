@@ -1,9 +1,25 @@
-# My first Web Site
+# Ecommerce Furniture Store
 
-For this project I used:
+A responsive furniture store website built as a learning project.
 
-1. Flexbox
-2. Grid
-3. Media Queries
+🔗 **Live site:** [ecommerce-miller.netlify.app](https://ecommerce-miller.netlify.app/)
 
-You can visit: [Ecommerce Site]()
+## What I practiced
+
+- **CSS Grid** — Product catalog layout and footer columns
+- **Flexbox** — Navigation and component alignment
+- **Media Queries** — Mobile-first responsive design
+
+## Pages
+
+- Home
+- About
+- Shop
+- Blog
+- Gallery
+- Contact
+
+## Note
+
+> This is a front-end only project. The contact form and cart buttons are non-functional.
+
